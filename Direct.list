@@ -1,14 +1,24 @@
 # Direct
+# Added by Codex
+DOMAIN-SUFFIX,remotepilot.site
+DOMAIN-SUFFIX,xkji.com
+DOMAIN-KEYWORD,airsim
 DOMAIN-KEYWORD,boc
 DOMAIN-KEYWORD,tapngo
 DOMAIN-KEYWORD,icbc
 DOMAIN-KEYWORD,xhs
 DOMAIN-KEYWORD,rednote
 DOMAIN-KEYWORD,alicdn
+# Added by Codex
+DOMAIN-KEYWORD,pinduoduo
+DOMAIN-KEYWORD,pdd
 DOMAIN-KEYWORD,macaupass
 DOMAIN-KEYWORD,asus
 DOMAIN-KEYWORD,antbank
 DOMAIN-KEYWORD,logitech
+# Added by Codex
+DOMAIN-KEYWORD,weixin
+DOMAIN-KEYWORD,wechat
 DOMAIN-SUFFIX,logi.com
 DOMAIN-SUFFIX,mo
 DOMAIN-SUFFIX,three.com.hk
@@ -26,8 +36,9 @@ DOMAIN-SUFFIX,letsencrypt.org
 DOMAIN-SUFFIX,ovscdns.com
 
 # WeChat HK
-IP-CIDR,43.159.0.0/16
-IP-CIDR,43.129.0.0/16
+# Updated by Codex
+IP-CIDR,43.159.0.0/16,no-resolve
+IP-CIDR,43.129.0.0/16,no-resolve
 
 #不知道是啥
 

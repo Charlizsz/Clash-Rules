@@ -40,7 +40,6 @@ DOMAIN,jules.google.com
 # Antigravity
 DOMAIN,antigravity.google
 DOMAIN,antigravity-unleash.goog
-DOMAIN,daily-cloudcode-pa.googleapis.com
 
 # Gemini Code Assist
 DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
@@ -60,3 +59,8 @@ DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,c.gle
 DOMAIN,aida.googleapis.com
 DOMAIN,aicode.googleapis.com
+
+# Added by Codex
+DOMAIN-KEYWORD,antigravity
+IP-CIDR,108.177.0.0/16,no-resolve
+IP-CIDR,172.217.0.0/16,no-resolve

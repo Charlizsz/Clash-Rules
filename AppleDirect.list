@@ -1,5 +1,10 @@
+# Added by Codex
+DOMAIN,captive.apple.com
+DOMAIN-SUFFIX,apple-native-relay.apple.com
+
 # Apple Music
-DOMAIN-SUFFIX,DOMAIN-SUFFIX,amp-account.itunes-apple.com.akadns.net
+# Updated by Codex
+DOMAIN-SUFFIX,amp-account.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,amp-account.itunes.apple.com
 DOMAIN-SUFFIX,aod-ssl.itunes.apple.com
 DOMAIN-SUFFIX,radio-activity.itunes.apple.com
@@ -26,6 +31,8 @@ DOMAIN-REGEX,^.+-fmipmobile\.icloud\.com$
 DOMAIN,fmipalservice.icloud.com
 DOMAIN-REGEX,^p[0-9]+-escrowproxy\.icloud\.com$
 DOMAIN-KEYWORD,fmfmobile
+# Added by Codex
+DOMAIN-REGEX,^p\d+-fmf\.icloud\.com$
 
 #  iCloud Music Library
 #DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
@@ -40,6 +47,8 @@ DOMAIN,play-edge.itunes.apple.co
 DOMAIN-SUFFIX,tv.apple.com
 
 # Apple Unknown Special
+# Added by Codex
+DOMAIN-REGEX,^.+\.dsc[a-z0-9]+\.akamai\.net$
 DOMAIN,tether.edge.apple
 DOMAIN,help.apple.com
 DOMAIN,amd-infra.itunes.apple.com
@@ -78,6 +87,11 @@ DOMAIN-KEYWORD,iphone
 DOMAIN-KEYWORD,contacts
 DOMAIN-KEYWORD,caldav
 DOMAIN-SUFFIX,iosapps.itunes.apple.com
+# Added by Codex
+DOMAIN,swcdn.apple.com
+DOMAIN,appldnld.apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,updates.cdn-apple.com
 DOMAIN-SUFFIX,developer.apple.com
 IP-CIDR,17.248.225.0/24,no-resolve
 IP-CIDR,17.253.150.0/24,no-resolve

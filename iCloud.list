@@ -10,3 +10,5 @@ DOMAIN-SUFFIX,apptrailers.itunes.apple.com
 DOMAIN-REGEX,^edge-.*\.icloud-content\.com$
 DOMAIN-REGEX,^.*-content\.icloud\.com$
 DOMAIN-REGEX,^p[0-9]+-sharedstreams\.icloud\.com$
+# Added by Codex
+DOMAIN-REGEX,^ak8s-prod-.*\.elb\..*\.amazonaws\.com$

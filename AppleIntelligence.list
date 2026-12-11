@@ -13,14 +13,22 @@ DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,mask-api.icloud.com
 DOMAIN-SUFFIX,mask-canary.icloud.com
 DOMAIN-SUFFIX,mask.apple-dns.net
+# Added by Codex
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-t.apple-dns.net
 DOMAIN-SUFFIX,canary.mask.apple-dns.net
 
 # Siri
+# Added by Codex
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,sequoia.apple.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
 
 # Others
-DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+# Updated by Codex
+DOMAIN-REGEX,^gspe[0-9]+-ssl\.ls\.apple\.com$
 DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,ocsp2.apple.com
 DOMAIN-SUFFIX,gateway.icloud.com
@@ -28,7 +36,6 @@ DOMAIN-SUFFIX,gateway.icloud.com
 # (might be useless, still testing. for 26.1 beta 3)
 #  "^.+\.dsc[a-z0-9]+\.akamai\.net$" maybe the lastest methods in ios 27
 DOMAIN,cp2.cloudflare.com
-DOMAIN-SUFFIX,seed.siri.apple.com
 DOMAIN-SUFFIX,gateway.fe2.apple-dns.net
 DOMAIN-REGEX,^.+\.dsc[a-z0-9]+\.akamai\.net$
 DOMAIN-SUFFIX,smoot.apple.cn
@@ -39,4 +46,5 @@ DOMAIN-KEYWORD,seed.siri.apple
 ;DOMAIN-SUFFIX,proxy.safebrowsing.apple
 
 # 2026.06.23 New found in iOS 27 beta2, all akamai domain.
-DOMAIN-SUFFIX,ohttp-relay1.fastly-edge.com
+# Updated by Codex
+DOMAIN-KEYWORD,ohttp-relay
